@@ -315,8 +315,7 @@ function App() {
           <div className="grid md:grid-cols-3 gap-6 max-w-4xl mx-auto mt-16 text-center">
             {[
               { label: 'DATA PREP REDUCED', value: '50%+', detail: 'Python ETL Automation' },
-              { label: 'STAKEHOLDERS SERVED', value: '20+', detail: 'Self-Service Analytics' },
-              { label: 'DOCUMENTS SEARCHED', value: '50,000+', detail: 'AI Retrieval Platform' }
+              { label: 'STAKEHOLDERS SERVED', value: '20+', detail: 'Self-Service Analytics' }
             ].map((stat, index) => (
               <div key={index} className="bg-white p-6 rounded-sm shadow-sm border border-brown/10">
                 <div className="text-xs tracking-widest text-brown/70 mb-2">{stat.label}</div>
