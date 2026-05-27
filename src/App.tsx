@@ -312,7 +312,7 @@ function App() {
               </button>
             </div>
           </div>
-          <div className="grid md:grid-cols-3 gap-6 max-w-4xl mx-auto mt-16 text-center">
+          <div className="grid md:grid-cols-2 gap-6 max-w-3xl mx-auto mt-16 text-center">
             {[
               { label: 'DATA PREP REDUCED', value: '50%+', detail: 'Python ETL Automation' },
               { label: 'STAKEHOLDERS SERVED', value: '20+', detail: 'Self-Service Analytics' }
